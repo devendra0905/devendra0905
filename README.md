@@ -1,6 +1,6 @@
 # Hi, I'm Devendra Pratap Singh 👋
 
-**DevOps & Cloud Infrastructure Engineer | CKA Certified**  
+**AWS, DevOps & Cloud Infrastructure Engineer | CKA Certified**  
 Pune, India | Building automated, observable, and secure cloud infrastructure across AWS & Kubernetes.
 
 ---
